@@ -12,12 +12,12 @@ I'm particularly interested in how assumptions about data and structure affect w
 <tr>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/Suyu210/Probabilistic-Agent-Workflow-Modeling">PAWM · Probabilistic Agent Workflow Modeling</a></h4>
-<p>State- and prefix-conditioned models of next-tool probabilities and recurring workflows. Complementary synthetic studies develop two-stage regularization: selecting informative state distinctions under finite data, then controlling confidence through convex probability shrinkage to balance clean and perturbed prediction losses.</p>
+<p>Predicting the next tool action from limited evidence. Complementary synthetic studies select informative state representations to reduce estimation error, then shrink predictive probabilities to temper noise-induced overconfidence.</p>
 <p><img src="assets/python.svg" width="12" height="12" alt=""> Python</p>
 </td>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/Suyu210/Conflict-Graph-Wireless-Scheduling">CGWS · Conflict-Graph Wireless Scheduling</a></h4>
-<p>Wireless scheduling through conflict graphs, maximum-weight independent sets, and opportunity costs. Exact boundary summaries preserve interactions so local gains match the full objective. Controlled simulations examine conflict reuse and compatible updates under explicit computation and communication budgets.</p>
+<p>Allocating wireless resources under interference and communication limits. Exact boundary summaries let local searches compute changes in the full objective; conflict graphs select compatible transmissions and improvements.</p>
 <p><img src="assets/python.svg" width="12" height="12" alt=""> Python</p>
 </td>
 </tr>
@@ -29,14 +29,14 @@ I'm particularly interested in how assumptions about data and structure affect w
 </td>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/Suyu210/Graph-Layout-Phase-Dynamics">GLPD · Graph Layout and Phase Dynamics</a></h4>
-<p>Graph visualization with spectral initialization, force-directed layouts, and Kuramoto phase dynamics on a shared weighted graph. Laplacian analysis connects the two views; force residuals and local versus global order parameters track layout equilibrium and synchronization.</p>
+<p>Making weighted graph structure readable through geometry and phase dynamics. Spectral initialization guides force-directed layouts, while Kuramoto dynamics track local and global synchronization on the same graph.</p>
 <p><img src="assets/python.svg" width="12" height="12" alt=""> Python</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/Suyu210/Time-Series-Modeling-Ensembles">TSME · Time-Series Modeling and Ensembles</a></h4>
-<p>An internship study of price versus log-return prediction, with chronological evaluation on a common price scale against persistence. Retrospective experiments examine shared bias and error covariance in ensembles, and test regime-aware routing between models.</p>
+<p>An internship study of systematic stock forecast errors. Log-return targets separate levels from changes; shared bias and error covariance guide ensemble analysis, with regime-aware routing tested retrospectively.</p>
 <p><img src="assets/python.svg" width="12" height="12" alt=""> Python</p>
 </td>
 <td width="50%"></td>
