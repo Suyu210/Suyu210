@@ -24,8 +24,7 @@ I'm particularly interested in how assumptions about data and structure affect w
 <tr>
 <td width="50%" valign="top">
 <h4>FTIM · Fractional Transport Inverse Modeling</h4>
-<p>In collaborative studies of Riesz fractional transport and inverse modeling, I checked discrete conservation and verified a fractal scaling exponent through effective resistance and random walks.</p>
-<p><em>(Personal exploration)</em> Audio-history experiments motivated a finite-dimensional recurrent visual memory that approximates power-law decay with four exponential modes. Transporting weighted features and observation weights together supports prediction through synthetic occlusions; normalized-readout analysis explains how temporal weights shape the memory readout.</p>
+<p>From nonlocal transport to power-law memory. <em>(Personal exploration)</em> Approximating a power-law kernel with four exponential modes gives a finite-dimensional recurrent state for visual prediction through synthetic occlusions.</p>
 <p><img src="assets/python.svg" width="12" height="12" alt=""> Python · Private repository</p>
 </td>
 <td width="50%" valign="top">
