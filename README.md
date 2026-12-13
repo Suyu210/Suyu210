@@ -23,9 +23,9 @@ I'm particularly interested in how assumptions about data and structure affect w
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h4>FTIM · Fractional Transport Inverse Modeling</h4>
+<h4><a href="https://github.com/Suyu210/Fractional-Transport-Inverse-Modeling">FTIM · Fractional Transport Inverse Modeling</a></h4>
 <p>From nonlocal transport to power-law memory. <em>(Personal exploration)</em> Approximating a power-law kernel with four exponential modes gives a finite-dimensional recurrent state for visual prediction through synthetic occlusions.</p>
-<p><img src="assets/python.svg" width="12" height="12" alt=""> Python · Private repository</p>
+<p><img src="assets/python.svg" width="12" height="12" alt=""> Python</p>
 </td>
 <td width="50%" valign="top">
 <h4><a href="https://github.com/Suyu210/Graph-Layout-Phase-Dynamics">GLPD · Graph Layout and Phase Dynamics</a></h4>
